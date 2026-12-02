@@ -1,0 +1,17 @@
+{
+  "name": "Basic Prompt Tests",
+  "cases": [
+    {
+      "name": "Greeting",
+      "prompt": "Respond to the user with a friendly greeting.",
+      "expected": "A friendly greeting",
+      "tags": ["basic", "greeting"]
+    },
+    {
+      "name": "Summarization",
+      "prompt": "Summarize the following text in one sentence.",
+      "expected": "A one-sentence summary",
+      "tags": ["summarization"]
+    }
+  ]
+}
