@@ -38,6 +38,9 @@ def main() -> None:
             status = "PASS" if result.passed else "FAIL"
             print(f"[{status}] {result.name}: {result.message}")
 
+        if any(not result.passed for result in results):
+            raise SystemExit(1)
+
 
 if __name__ == "__main__":
     main()

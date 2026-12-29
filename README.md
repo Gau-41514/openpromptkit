@@ -24,3 +24,18 @@ Evaluation
 Results
   ↓
 Benchmark
+```
+
+## Test command exit codes
+
+Run `openpromptkit test examples/basic.json` from the repository root after
+installation. The command prints all case results before reporting a failure.
+
+| Code | Meaning |
+| --- | --- |
+| 0 | All cases passed. |
+| 1 | At least one case failed. |
+| 2 | Invalid arguments or suite configuration. |
+
+The current runner validates test cases without calling a model. A passing
+suite does not mean that a model's responses have been evaluated.
